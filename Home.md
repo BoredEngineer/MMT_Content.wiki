@@ -6,4 +6,6 @@ Toolkit is split into two parts:
 
 This wiki is dedicated to content examples, for using only MMT Plugin refer to this guide: https://github.com/BoredEngineer/MMT_Plugin/wiki
 
+Check panel on the right for specific section of interest ->
+
 
