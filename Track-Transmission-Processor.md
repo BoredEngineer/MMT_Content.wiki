@@ -16,6 +16,7 @@ projection is necessary to make sure that track is influenced only by part of re
 > SprocketAngularVelocity += ReactionTorque / Sprocket&TrackMomentOfInertia * deltaTime
 
 
+
 **Modular** version is build to be used with modular drive train components and doesn't integrate angular velocity by itself. It relies on velocity being integrated in one of the previous components in the chain. It will receive reaction force from friction components and pass it back into modular drive train chain of components after converting it into torque.
 
 Both components can apply brakes to tracks and which will lower angular velocity of sprocket unless it's already at zero.
