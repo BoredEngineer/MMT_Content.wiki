@@ -1,0 +1,1 @@
+Component specific to tracked vehicle. Takes care of preparing data for friction calculation and processing of reaction force from friction components.
