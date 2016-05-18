@@ -1,0 +1,1 @@
+Clutch is a common component to be placed between engine and the rest of the drive train.
