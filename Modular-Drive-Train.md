@@ -3,7 +3,7 @@ The purpose of Modular Drive Train is to model behavior of the elements such as 
 Small video to demonstrate some of the features:
 https://www.youtube.com/watch?v=IfURzYr2DiM
 
-[B]A lot of credit for this system goes to 0lento as it wouldn't be possible to implement this without his help![/B]
+**A lot of credit for this system goes to 0lento as it wouldn't be possible to implement this without his help!**
 
 Each component of the drive train is build to be used as replaceable module. The main motivation for this is rather simple - to avoid writing custom implementation for each configuration of the drive train. Let me show you what I mean by this.
 This is a typical configuration of the car's drive train:
