@@ -2,7 +2,6 @@ Track Transmission Processor is a component specific to tracked vehicles. It tak
 There are two variants of this component - "simple" and modular.
 
 **Simple** version of component (TrackTransmissionProcessor) expect a torque, coming from the engine (could be constant or retrieved from curve) as an input parameter to update function. Torque is then used to integrate angular velocity of sprocket, taking into account moment of inertia of both sprocket and track:
-
 `SprocketAngularVelocity += EngineTorque / Sprocket&TrackMomentOfInertia * deltaTime`
 
 Using sprocket angular velocity and radius of sprocket we can calculate linear velocity of the track as:
