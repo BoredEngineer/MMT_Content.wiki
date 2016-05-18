@@ -1,0 +1,1 @@
+Common component that allows to split power transfer in drive train.
